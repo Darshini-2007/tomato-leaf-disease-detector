@@ -1,0 +1,245 @@
+{
+  "architecture": "TomatoLeafCNN (10-class CNN, 160x160 RGB)",
+  "device": "cuda",
+  "num_classes": 10,
+  "class_names": [
+    "Bacterial_spot",
+    "Early_blight",
+    "healthy",
+    "Late_blight",
+    "Leaf_Mold",
+    "Mosaic_virus",
+    "Septoria_leaf_spot",
+    "Spider_mite",
+    "Target_Spot",
+    "Yellow_Leaf_Curl_Virus"
+  ],
+  "display_labels": [
+    "Bacterial Spot",
+    "Early Blight",
+    "Healthy",
+    "Late Blight",
+    "Leaf Mold",
+    "Mosaic Virus",
+    "Septoria Leaf Spot",
+    "Spider Mite",
+    "Target Spot",
+    "Yellow Leaf Curl Virus"
+  ],
+  "class_counts": {
+    "Bacterial_spot": 99,
+    "Early_blight": 100,
+    "healthy": 100,
+    "Late_blight": 100,
+    "Leaf_Mold": 100,
+    "Mosaic_virus": 100,
+    "Septoria_leaf_spot": 100,
+    "Spider_mite": 100,
+    "Target_Spot": 100,
+    "Yellow_Leaf_Curl_Virus": 100
+  },
+  "train_samples": 679,
+  "val_samples": 120,
+  "test_samples": 200,
+  "best_epoch": 35,
+  "test_loss": 0.3376,
+  "test_accuracy": 0.89,
+  "confusion_matrix": [
+    [
+      19,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      11,
+      0,
+      6,
+      0,
+      0,
+      1,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      18,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      17,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      18,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      20,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      18,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      20,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      18,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      19
+    ]
+  ],
+  "classification_report": {
+    "Bacterial Spot": {
+      "precision": 0.95,
+      "recall": 0.95,
+      "f1-score": 0.95,
+      "support": 20.0
+    },
+    "Early Blight": {
+      "precision": 0.9166666666666666,
+      "recall": 0.55,
+      "f1-score": 0.6875,
+      "support": 20.0
+    },
+    "Healthy": {
+      "precision": 0.9473684210526315,
+      "recall": 0.9,
+      "f1-score": 0.9230769230769231,
+      "support": 20.0
+    },
+    "Late Blight": {
+      "precision": 0.7391304347826086,
+      "recall": 0.85,
+      "f1-score": 0.7906976744186046,
+      "support": 20.0
+    },
+    "Leaf Mold": {
+      "precision": 0.9,
+      "recall": 0.9,
+      "f1-score": 0.9,
+      "support": 20.0
+    },
+    "Mosaic Virus": {
+      "precision": 0.9523809523809523,
+      "recall": 1.0,
+      "f1-score": 0.975609756097561,
+      "support": 20.0
+    },
+    "Septoria Leaf Spot": {
+      "precision": 0.9,
+      "recall": 0.9,
+      "f1-score": 0.9,
+      "support": 20.0
+    },
+    "Spider Mite": {
+      "precision": 0.9523809523809523,
+      "recall": 1.0,
+      "f1-score": 0.975609756097561,
+      "support": 20.0
+    },
+    "Target Spot": {
+      "precision": 0.782608695652174,
+      "recall": 0.9,
+      "f1-score": 0.8372093023255814,
+      "support": 20.0
+    },
+    "Yellow Leaf Curl Virus": {
+      "precision": 0.9047619047619048,
+      "recall": 0.95,
+      "f1-score": 0.926829268292683,
+      "support": 20.0
+    },
+    "accuracy": 0.89,
+    "macro avg": {
+      "precision": 0.8945298027677892,
+      "recall": 0.89,
+      "f1-score": 0.8866532680308914,
+      "support": 200.0
+    },
+    "weighted avg": {
+      "precision": 0.894529802767789,
+      "recall": 0.89,
+      "f1-score": 0.8866532680308914,
+      "support": 200.0
+    }
+  },
+  "classification_report_text": "                        precision    recall  f1-score   support\n\n        Bacterial Spot     0.9500    0.9500    0.9500        20\n          Early Blight     0.9167    0.5500    0.6875        20\n               Healthy     0.9474    0.9000    0.9231        20\n           Late Blight     0.7391    0.8500    0.7907        20\n             Leaf Mold     0.9000    0.9000    0.9000        20\n          Mosaic Virus     0.9524    1.0000    0.9756        20\n    Septoria Leaf Spot     0.9000    0.9000    0.9000        20\n           Spider Mite     0.9524    1.0000    0.9756        20\n           Target Spot     0.7826    0.9000    0.8372        20\nYellow Leaf Curl Virus     0.9048    0.9500    0.9268        20\n\n              accuracy                         0.8900       200\n             macro avg     0.8945    0.8900    0.8867       200\n          weighted avg     0.8945    0.8900    0.8867       200\n"
+}
