@@ -19,7 +19,6 @@ from model import (
 )
 
 PROJECT_ROOT = Path(__file__).resolve().parent
-DATA_DIR = PROJECT_ROOT / "data"
 MODELS_DIR = PROJECT_ROOT / "models"
 MODEL_PATH = MODELS_DIR / "tomato_cnn.pth"
 METRICS_PATH = MODELS_DIR / "metrics.json"
@@ -89,10 +88,6 @@ def render_confusion_matrix(cm: np.ndarray, labels: list[str]) -> plt.Figure:
 
 def main() -> None:
     st.title("Tomato Leaf Disease Detector")
-
-    if not DATA_DIR.exists():
-        st.error(f"Dataset directory is unavailable at `{DATA_DIR}`.")
-        return
 
     bundle = load_trained_model(MODEL_PATH)
     metrics = load_metrics(METRICS_PATH)
